@@ -1,0 +1,51 @@
+.app-container {
+    display: grid;
+    grid-template-columns: 0.7fr 3fr 0.7fr;
+    height: 100vh;
+  }
+  
+  .sidebar {
+    position: sticky;
+    top: 0;
+    background: white;
+    padding: 18px 24px;
+    border-right: 1px solid #ddd;
+    overflow-y: auto;
+  
+  }
+  
+  .left-sidebar {
+    position: sticky;
+    top: 0;
+    border-right: 1px solid #ccc;
+    overflow-y: auto;
+  }
+  
+  .right-sidebar {
+    position: sticky;
+    top: 0;
+    border-left: 1px solid #ccc;
+    overflow-y: auto;
+  }
+  
+  .canvas {
+    background: white;
+    position: relative;
+    border: 2px dashed white;
+  }
+  .canvas-container {
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    padding: 20px;
+  }
+  .resizable-canvas-container {
+   
+    border: 2px dashed #ccc;
+    background-color: white;
+    overflow: hidden;
+    position: relative;
+  }
+  
